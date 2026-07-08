@@ -1,0 +1,29 @@
+{
+ "package": "audit_content",
+ "patches": [
+  {
+   "id": "a3914",
+   "field": "exDe",
+   "new": "Jede Vortreppe vor einem Grachtenhaus ist anders.",
+   "reason": "Vortritt bedeutet im Deutschen Vorrang (jemandem den Vortritt lassen), nicht die Eingangstreppe; die stoep ist die Vortreppe."
+  },
+  {
+   "id": "a3101",
+   "field": "note",
+   "new": "Artikel wie erwartet: de haven entspricht der Hafen.",
+   "reason": "Die Note behauptet mit obwohl einen Artikelkontrast, der nicht existiert; der Hafen (de-Wort) zu de haven ist die regulaere Entsprechung, anders als bei het beton oder de oever."
+  },
+  {
+   "id": "c0702",
+   "field": "note",
+   "new": "wandelen deckt Spazieren und Wandern ab: een wandeltocht ist eine Wanderung, wandelschoenen sind Wanderschuhe.",
+   "reason": "Die Note (Nicht wandern!) widerspricht der eigenen Uebersetzung (spazieren gehen, wandern) und ist sachlich falsch: wandelen ist das normale Wort auch fuer Wandern."
+  },
+  {
+   "id": "c2317",
+   "field": "note",
+   "new": "zwaar heißt schwer, auch übertragen: zwaar werk, een zware dag; für schwierig sagt man moeilijk.",
+   "reason": "Die Behauptung nur fuer Gewicht ist sachlich falsch; zwaar wird im Niederlaendischen breit uebertragen gebraucht (zwaar werk, zware storm), nur schwierig im Sinn von knifflig ist moeilijk."
+  }
+ ]
+}

@@ -743,7 +743,7 @@
    "exDe": "Der Hafen von Rotterdam ist der größte Europas.",
    "cat": "Hafen",
    "prod": true,
-   "note": "Achtung Artikel: de haven, obwohl der Hafen."
+   "note": "Artikel wie erwartet: de haven entspricht der Hafen."
   },
   {
    "id": "a3102",
@@ -1684,7 +1684,7 @@
    "article": "de",
    "plural": "stoepen",
    "exNl": "Elke stoep voor een grachtenpand is anders.",
-   "exDe": "Jeder Vortritt vor einem Grachtenhaus ist anders.",
+   "exDe": "Jede Vortreppe vor einem Grachtenhaus ist anders.",
    "cat": "Amsterdam",
    "prod": false,
    "note": "Bei Grachtenhäusern der erhöhte Eingangsbereich mit Treppe."
