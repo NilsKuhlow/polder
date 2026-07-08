@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Polder — Niederländisch in 40 Tagen</title>
+<meta name="description" content="Polder: Niederländisch lernen in 40 Tagen. Tagesplan, Leitner-Karteikarten in beide Richtungen, Schreibübungen, Aussprache und Grammatik-Mikrolektionen. Mit Architektur- und Hafenvokabular." />
+<meta name="theme-color" content="#FFFFFF" />
+<meta name="color-scheme" content="light" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="icons/icon-180.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Polder" />
+<link rel="stylesheet" href="colors_and_type.css" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ UPDATE BANNER ============ -->
+<div id="update-banner" class="banner" hidden>
+  <span>Neue Version verfügbar.</span>
+  <button id="update-btn" class="btn btn--accent">Jetzt laden</button>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#" class="brand" data-nav="home" aria-label="Polder, zur Startseite">
+    <span class="brand-mark">Polder</span>
+  </a>
+  <nav class="nav-links" aria-label="Hauptnavigation">
+    <a href="#" class="nav-link" data-nav="home">Start</a>
+    <a href="#" class="nav-link" data-nav="learn">Lernen</a>
+    <a href="#" class="nav-link" data-nav="browse">Suche</a>
+    <a href="#" class="nav-link" data-nav="stats">Statistik</a>
+    <a href="#" class="nav-link" data-nav="more">Mehr</a>
+  </nav>
+</header>
+
+<main id="app">
+
+  <!-- ============ HOME ============ -->
+  <section class="screen is-active" data-screen="home">
+    <div class="wrap">
+      <p id="sim-flag" class="sim-flag" hidden></p>
+
+      <div class="home-top">
+        <div class="day-head">
+          <span id="day-label" class="label">Tag</span>
+          <span id="day-num" class="day-num">1 <span class="of">/ 40</span></span>
+          <p id="day-date" class="day-date"></p>
+        </div>
+        <div id="day-nav" class="day-nav">
+          <button id="day-prev" class="btn" aria-label="Vorheriger Tag">&#8592;</button>
+          <button id="day-next" class="btn" aria-label="Nächster Tag">&#8594;</button>
+        </div>
+      </div>
+
+      <div id="trip-countdown" class="countdown" hidden></div>
+      <div id="week-goal" class="week-goal" hidden></div>
+
+      <div id="band" class="band" aria-label="40-Tage-Fortschritt"></div>
+
+      <div class="section-head">
+        <p id="program-label" class="label">Tagesprogramm</p>
+        <p id="home-due" class="small"></p>
+      </div>
+      <div id="program" class="program"></div>
+
+      <div class="home-actions">
+        <button class="btn btn--primary" data-action="review">Wiederholen</button>
+        <button class="btn" data-action="new">Neue Karten</button>
+        <button class="btn" data-action="write">Schreiben</button>
+        <button class="btn" data-action="test">Testen</button>
+        <button class="btn" data-action="trip-browse" id="action-trip" hidden>Exkursion: Praxis-Vokabular</button>
+        <button class="btn" data-action="ahead" id="action-ahead" hidden>Nächsten Tag vorziehen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LESSON ============ -->
+  <section class="screen" data-screen="lesson">
+    <div class="wrap">
+      <button class="btn--ghost" data-nav="home">Zurück</button>
+      <p id="ls-label" class="label" style="display:block; margin-top: var(--s-5);"></p>
+      <h2 id="ls-title"></h2>
+      <p id="ls-minutes" class="small"></p>
+      <div id="ls-body" class="lesson-body"></div>
+      <div id="ls-examples" class="lesson-examples"></div>
+      <div class="home-actions">
+        <button id="ls-done" class="btn btn--primary" data-action="lesson-done">Als gelesen markieren</button>
+        <button class="btn" data-nav="home">Zur Übersicht</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEARN ============ -->
+  <section class="screen" data-screen="learn">
+    <!-- empty / done state -->
+    <div id="learn-empty" class="wrap learn-empty" hidden>
+      <p class="label">Lernen</p>
+      <h2 id="learn-empty-title">Nichts fällig.</h2>
+      <p id="learn-empty-text" class="lede"></p>
+      <div class="home-actions">
+        <button class="btn btn--primary" data-action="new" id="learn-empty-new">Neue Karten lernen</button>
+        <button class="btn" data-nav="home">Zur Übersicht</button>
+      </div>
+    </div>
+
+    <!-- active card -->
+    <div id="learn-active" class="learn-active" hidden>
+      <div class="learn-bar">
+        <button class="btn--ghost learn-exit" data-nav="home" aria-label="Lernen beenden">Beenden</button>
+        <div class="learn-progress"><span id="lc-progress" class="learn-progress-fill"></span></div>
+        <span id="lc-counter" class="mono learn-counter">0 / 0</span>
+      </div>
+
+      <article class="flashcard">
+        <div class="flashcard-meta">
+          <span id="lc-dir" class="dir-label"></span>
+          <button id="bookmark-btn" class="mark-toggle" aria-pressed="false">
+            <span class="mark-glyph" aria-hidden="true">▫</span><span class="mark-text">Merken</span>
+          </button>
+        </div>
+
+        <div class="flashcard-body">
+          <span id="lc-category" class="label"></span>
+          <h2 id="lc-question" class="flashcard-question"></h2>
+          <div id="lc-answer" class="flashcard-answer" aria-live="polite" aria-atomic="true" hidden></div>
+        </div>
+        <p id="lc-day" class="flashcard-source mono"></p>
+      </article>
+
+      <div class="learn-actions">
+        <button id="reveal-btn" class="btn btn--primary btn--block">Antwort zeigen</button>
+        <div id="grade-buttons" class="grade-buttons" hidden>
+          <button class="btn grade" data-grade="0">Nicht gewusst</button>
+          <button class="btn grade" data-grade="1">Teils</button>
+          <button class="btn btn--accent grade" data-grade="2">Gewusst</button>
+        </div>
+      </div>
+      <p class="learn-hint small">Leertaste: aufdecken · 1 / 2 / 3: bewerten · M: merken · A: anhören</p>
+    </div>
+  </section>
+
+  <!-- ============ WRITE ============ -->
+  <section class="screen" data-screen="write">
+    <div id="write-empty" class="wrap learn-empty" hidden>
+      <p class="label">Schreiben</p>
+      <h2>Noch nichts zu schreiben.</h2>
+      <p class="lede">Lerne zuerst ein paar neue Karten, dann gibt es hier Schreibaufgaben.</p>
+      <div class="home-actions">
+        <button class="btn btn--primary" data-action="new">Neue Karten lernen</button>
+        <button class="btn" data-nav="home">Zur Übersicht</button>
+      </div>
+    </div>
+
+    <div id="write-run" class="write-run" hidden>
+      <div class="learn-bar">
+        <button class="btn--ghost learn-exit" data-nav="home">Beenden</button>
+        <div class="learn-progress"><span id="wr-progress" class="learn-progress-fill"></span></div>
+        <span id="wr-counter" class="mono learn-counter">0 / 0</span>
+      </div>
+
+      <div class="write-card">
+        <span class="dir-label">DE naar NL</span>
+        <h2 id="wr-prompt" class="write-prompt" style="margin-top: var(--s-4);"></h2>
+        <p id="wr-hint" class="write-hint"></p>
+        <input id="wr-input" class="write-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Niederländisch eintippen …" />
+        <div id="wr-feedback" class="write-feedback" hidden>
+          <span id="wr-verdict" class="write-verdict"></span>
+          <p id="wr-solution" class="write-solution"></p>
+          <div id="wr-example" class="answer-example"></div>
+        </div>
+      </div>
+
+      <div class="learn-actions">
+        <button id="wr-check" class="btn btn--primary btn--block">Prüfen</button>
+        <button id="wr-next" class="btn btn--primary btn--block" hidden>Weiter</button>
+      </div>
+      <p class="learn-hint small">Enter: prüfen und weiter</p>
+    </div>
+
+    <div id="write-result" class="wrap write-result" hidden>
+      <p class="label">Schreiben</p>
+      <p id="wr-score" class="write-score">0 / 10</p>
+      <p id="wr-score-sub" class="lede"></p>
+      <div class="home-actions">
+        <button class="btn btn--primary" data-action="write">Noch eine Runde</button>
+        <button class="btn" data-nav="home">Zur Übersicht</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEST ============ -->
+  <section class="screen" data-screen="test">
+    <div class="wrap">
+      <!-- setup -->
+      <div id="exam-setup" class="exam-setup">
+        <p class="label">Testen</p>
+        <h2>Wortschatz testen</h2>
+        <p class="lede">Eine feste Anzahl Karten am Stück, ohne Wiederholungsschlaufe
+          und ohne Einfluss auf deine Boxen. Am Ende siehst du deine Trefferquote.</p>
+
+        <fieldset class="field">
+          <legend class="label">Modul</legend>
+          <div id="exam-subjects" class="chip-row"></div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend class="label">Anzahl Karten</legend>
+          <div class="chip-row" id="exam-counts">
+            <button class="chip" data-count="10">10</button>
+            <button class="chip is-on" data-count="20">20</button>
+            <button class="chip" data-count="30">30</button>
+          </div>
+        </fieldset>
+
+        <button class="btn btn--primary btn--block" data-action="test-start">Test starten</button>
+      </div>
+
+      <!-- run -->
+      <div id="exam-run" class="exam-run" hidden>
+        <div class="learn-bar">
+          <button class="btn--ghost learn-exit" data-action="test-quit">Abbrechen</button>
+          <div class="learn-progress"><span id="ex-progress" class="learn-progress-fill"></span></div>
+          <span id="ex-counter" class="mono learn-counter">0 / 0</span>
+        </div>
+        <article class="flashcard">
+          <div class="flashcard-meta">
+            <span class="dir-label">NL naar DE</span>
+          </div>
+          <div class="flashcard-body">
+            <span id="ex-category" class="label"></span>
+            <h2 id="ex-question" class="flashcard-question"></h2>
+            <div id="ex-answer" class="flashcard-answer" aria-live="polite" aria-atomic="true" hidden></div>
+          </div>
+        </article>
+        <div class="learn-actions">
+          <button id="ex-reveal-btn" class="btn btn--primary btn--block">Antwort zeigen</button>
+          <div id="ex-grade-buttons" class="grade-buttons" hidden>
+            <button class="btn grade" data-exgrade="0">Falsch</button>
+            <button class="btn grade" data-exgrade="1">Teils</button>
+            <button class="btn btn--accent grade" data-exgrade="2">Richtig</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- result -->
+      <div id="exam-result" class="exam-result" hidden>
+        <p class="label">Ergebnis</p>
+        <p id="ex-grade" class="exam-grade">0%</p>
+        <p id="ex-grade-sub" class="lede"></p>
+        <div id="ex-breakdown" class="ex-breakdown"></div>
+        <div class="home-actions">
+          <button class="btn btn--primary" data-action="test">Neuer Test</button>
+          <button class="btn" data-nav="home">Zur Übersicht</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BROWSE / SEARCH ============ -->
+  <section class="screen" data-screen="browse">
+    <div class="wrap">
+      <p class="label">Suche</p>
+      <input id="search-input" class="search-input" type="search" placeholder="Wort oder Begriff suchen …" autocomplete="off" />
+      <div id="filter-chips" class="chip-row filter-chips"></div>
+      <p id="browse-count" class="small"></p>
+      <div id="browse-results" class="browse-results"></div>
+    </div>
+
+    <!-- detail overlay -->
+    <div id="browse-detail" class="detail" hidden>
+      <div class="wrap">
+        <button class="btn--ghost" data-action="detail-close">Zurück zur Liste</button>
+        <article class="flashcard flashcard--static">
+          <div class="flashcard-meta">
+            <span id="bd-category" class="label"></span>
+            <button id="bd-bookmark" class="mark-toggle" aria-pressed="false">
+              <span class="mark-glyph" aria-hidden="true">▫</span><span class="mark-text">Merken</span>
+            </button>
+          </div>
+          <div class="flashcard-body">
+            <h2 id="bd-question" class="flashcard-question"></h2>
+            <div id="bd-answer" class="flashcard-answer"></div>
+          </div>
+          <p id="bd-meta" class="flashcard-source mono"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="screen" data-screen="stats">
+    <div class="wrap">
+      <p class="label">Statistik</p>
+      <div class="stat-grid">
+        <div class="stat"><span id="stat-streak" class="stat-num">0</span><span id="stat-streak-label" class="label">Tage in Folge</span></div>
+        <div class="stat"><span id="stat-due" class="stat-num">0</span><span class="label">Heute fällig</span></div>
+        <div class="stat"><span id="stat-known" class="stat-num">0</span><span class="label">Wörter sitzen</span></div>
+        <div class="stat"><span id="stat-total" class="stat-num">0</span><span class="label">Karten gesamt</span></div>
+      </div>
+
+      <div class="section-head"><p class="label">Fortschritt je Modul</p></div>
+      <div id="subject-progress" class="subject-progress"></div>
+
+      <div class="section-head"><p class="label">Boxenverteilung</p></div>
+      <div id="box-dist" class="box-dist"></div>
+
+      <div class="section-head"><p class="label">Schreiben</p></div>
+      <div id="typing-stats" class="subject-progress"></div>
+
+      <div class="section-head"><p class="label">Aktivität (30 Tage)</p></div>
+      <div id="heatmap" class="heatmap"></div>
+    </div>
+  </section>
+
+  <!-- ============ MORE / SETTINGS ============ -->
+  <section class="screen" data-screen="more">
+    <div class="wrap">
+      <p class="label">Mehr</p>
+      <h2>Einstellungen</h2>
+
+      <div class="settings-list">
+        <div class="setting">
+          <label class="label" for="start-date-input">Startdatum (Tag 1)</label>
+          <input id="start-date-input" type="date" class="text-input" />
+        </div>
+
+        <div class="setting">
+          <label class="label" for="trip-date-input">Exkursionsdatum</label>
+          <input id="trip-date-input" type="date" class="text-input" />
+        </div>
+
+        <div class="setting">
+          <label class="label" for="new-cap-select">Neue Karten pro Session</label>
+          <select id="new-cap-select" class="text-input">
+            <option value="">Normal (bis 40)</option>
+            <option value="20">Reduziert (20)</option>
+          </select>
+          <p class="small">Reduzieren, wenn die tägliche Last zu hoch wird. Das Curriculum streckt sich dann.</p>
+        </div>
+
+        <div class="setting">
+          <p class="label">Aussprache</p>
+          <p id="tts-status" class="small">Stimme wird gesucht …</p>
+          <div class="home-actions" style="margin-bottom:0">
+            <button class="btn" data-action="tts-test">Stimme testen</button>
+          </div>
+        </div>
+
+        <div class="setting">
+          <p class="label">Fortschritt sichern</p>
+          <div class="home-actions" style="margin-bottom:0">
+            <button class="btn" data-action="backup">Exportieren</button>
+            <label class="btn" for="restore-input">Einspielen</label>
+            <input id="restore-input" type="file" accept="application/json" hidden />
+          </div>
+        </div>
+
+        <div class="setting">
+          <p class="label">Zurücksetzen</p>
+          <button class="btn" data-action="reset">Allen Fortschritt löschen</button>
+        </div>
+      </div>
+
+      <div class="section-head"><p class="label">Über</p></div>
+      <div class="prose" id="about">
+        <p>Polder ist ein privates Lernwerkzeug: Niederländisch in 40 Tagen,
+          danach Erhaltungsmodus bis zur Exkursion. Karten wandern nach dem
+          Leitner-Prinzip durch fünf Boxen, gut Gelerntes wird zusätzlich in
+          der Richtung Deutsch nach Niederländisch abgefragt.</p>
+        <p class="small">Daten bleiben auf diesem Gerät (localStorage). Kein Konto,
+          kein Tracking, keine Übertragung an Server.</p>
+        <p><a href="#" data-nav="legal">Impressum &amp; Datenschutz</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEGAL ============ -->
+  <section class="screen" data-screen="legal">
+    <div class="wrap prose">
+      <button class="btn--ghost" data-nav="more">Zurück</button>
+      <h2>Impressum</h2>
+      <p>Angaben gemäß § 5 DDG<br />
+        Nils Kuhlow<br />[Anschrift]<br />nils.kuhlow@gmail.com</p>
+      <p class="small">Privates, nicht-kommerzielles Projekt zum eigenen
+        Sprachenlernen.</p>
+      <h2>Datenschutz</h2>
+      <p>Diese Anwendung speichert deinen Lernfortschritt ausschließlich lokal im
+        Browser (localStorage). Es werden keine personenbezogenen Daten erhoben,
+        verarbeitet oder an Dritte übermittelt. Es gibt kein Benutzerkonto und kein
+        Analyse-Tracking. Die Sprachausgabe nutzt die Sprachsynthese deines
+        Geräts.</p>
+      <p class="small">Beim Aufruf über GitHub Pages gelten zusätzlich die
+        Datenschutzhinweise von GitHub, Inc. (Server-Logs, US-Drittland).</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FIRST VISIT ============ -->
+<div id="first-visit" class="modal" hidden>
+  <div class="modal-card">
+    <p class="brand-mark modal-brand">Polder</p>
+    <h2 id="fv-title"></h2>
+    <div id="fv-body" class="prose"></div>
+    <div class="modal-actions">
+      <button id="fv-back" class="btn" hidden>Zurück</button>
+      <button id="fv-next" class="btn btn--primary">Weiter</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TOAST ============ -->
+<div id="toast" class="toast" hidden></div>
+
+<script src="data_core.js"></script>
+<script src="data_arch.js"></script>
+<script src="lessons.js"></script>
+<script src="typing.js"></script>
+<script src="tts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

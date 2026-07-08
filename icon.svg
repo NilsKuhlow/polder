@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Polder: Land unter der Wasserlinie. Weiß, Near-Black, ein gelber Deich. -->
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <rect y="336" width="512" height="176" fill="#0A0A0A"/>
+  <rect y="316" width="512" height="20" fill="#FFED29"/>
+</svg>

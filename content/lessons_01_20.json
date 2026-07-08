@@ -1,0 +1,405 @@
+{
+ "package": "lessons_01_20",
+ "lessons": [
+  {
+   "day": 1,
+   "title": "Aussprache: ij, ui, oe und das rachige g",
+   "minutes": 3,
+   "body": "Niederländisch liest sich fast wie Deutsch, klingt aber anders. Die wichtigsten Unterschiede:\n- **ij** und **ei** klingen gleich, etwa wie 'äi' (nicht wie deutsches 'ei'): wijn, klein.\n- **ui** ist der schwerste Laut, ungefähr 'öü' mit runden Lippen: huis, tuin.\n- **oe** ist ein deutsches u: boek klingt wie 'buk'.\n- **eu** ähnelt einem langen ö: leuk.\n- **g** und **ch** sind derselbe raue Rachenlaut wie in 'Bach', auch am Wortanfang: goed, graag.\n- **sch** ist s plus Rachenlaut, kein deutsches 'sch': school.\n- **w** ist weicher als im Deutschen, **v** liegt zwischen w und f.\nTypischer Fehler: goed wie 'gud' mit deutschem g zu sprechen. Der Rachenlaut ist das akustische Markenzeichen des Niederländischen, von Anfang an mitsprechen.",
+   "examples": [
+    {
+     "nl": "Ik drink graag een glas wijn.",
+     "de": "Ich trinke gern ein Glas Wein."
+    },
+    {
+     "nl": "Het huis heeft een mooie tuin.",
+     "de": "Das Haus hat einen schönen Garten."
+    },
+    {
+     "nl": "De school is goed.",
+     "de": "Die Schule ist gut."
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Personalpronomen, zijn und hebben",
+   "minutes": 3,
+   "body": "Die zwei wichtigsten Verben sind unregelmäßig, wie im Deutschen. Präsens von **zijn** (sein) und **hebben** (haben):\n- ik **ben** / ik **heb**\n- jij **bent** / jij **hebt** (du)\n- u **bent** / u **hebt** (Sie)\n- hij, zij, het **is** / **heeft**\n- wij **zijn** / **hebben**\n- jullie **zijn** / **hebben** (ihr)\n- zij **zijn** / **hebben** (sie, Plural)\nMerkpunkte:\n- Fast alle Pronomen haben eine betonte Form (jij, zij, wij) und eine unbetonte (je, ze, we). Beide sind korrekt, gesprochen dominiert die kurze Form.\n- **u** ist das deutsche 'Sie', nimmt aber die Verbform der 2. Person Singular.\n- **jullie** entspricht dem deutschen 'ihr'.\nTypischer Fehler: jij is statt jij bent. Und aufpassen: zij is (sie ist) und zij zijn (sie sind) unterscheiden sich nur am Verb.",
+   "examples": [
+    {
+     "nl": "Ik ben moe, maar ik heb tijd.",
+     "de": "Ich bin müde, aber ich habe Zeit."
+    },
+    {
+     "nl": "Jullie zijn studenten.",
+     "de": "Ihr seid Studenten."
+    },
+    {
+     "nl": "Zij heeft een vraag.",
+     "de": "Sie hat eine Frage."
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Artikel de/het und der Plural",
+   "minutes": 3,
+   "body": "Niederländisch hat nur zwei bestimmte Artikel: **de** und **het**. Der unbestimmte Artikel ist immer **een**.\n- Etwa 75 Prozent aller Substantive sind de-Wörter: im Zweifel de raten.\n- Alle Diminutive sind het-Wörter: het meisje, het huisje.\n- Lerntipp: jedes Substantiv immer mit Artikel lernen (het huis, nicht nur huis). Der Artikel steuert später Adjektive, Demonstrativa und Relativpronomen.\nPluralbildung:\n- Die meisten Wörter bekommen **-en**: boek, boeken; huis, huizen.\n- **-s** nach unbetonter Endsilbe (-el, -er, -en, -je) und bei vielen Fremdwörtern: tafels, meisjes, auto's.\n- Im Plural steht immer **de**: het huis, aber de huizen.\nTypischer Fehler: das deutsche Genus blind übertragen. Oft passt es (das Haus, het huis), aber nicht immer: das Auto, doch de auto.",
+   "examples": [
+    {
+     "nl": "Het meisje leest een boek.",
+     "de": "Das Mädchen liest ein Buch."
+    },
+    {
+     "nl": "De huizen in de straat zijn oud.",
+     "de": "Die Häuser in der Straße sind alt."
+    },
+    {
+     "nl": "De auto staat voor het huis.",
+     "de": "Das Auto steht vor dem Haus."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Präsens und Verneinung: niet vs. geen",
+   "minutes": 3,
+   "body": "Das Präsens ist einfacher als im Deutschen. Grundlage ist der **Stamm** (Infinitiv ohne -en: werken, werk).\n- ik: Stamm (ik werk)\n- jij, u, hij, zij, het: Stamm + **t** (jij werkt, hij werkt)\n- wij, jullie, zij: Infinitiv (wij werken)\n- Bei Inversion fällt das -t der jij-Form weg: werk jij? (aber: werkt hij?)\nVerneinung, hier liegt der Kernunterschied:\n- **geen** verneint Substantive mit unbestimmtem oder ohne Artikel, wie deutsches 'kein': ik heb geen tijd.\n- **niet** verneint alles andere (Verben, Adjektive, bestimmte Substantive): ik werk niet, het is niet duur.\nTypischer Fehler deutscher Lerner: ik heb niet tijd. Zuverlässige Faustregel: wo im Deutschen 'kein' steht, muss geen stehen.",
+   "examples": [
+    {
+     "nl": "Hij werkt vandaag niet.",
+     "de": "Er arbeitet heute nicht."
+    },
+    {
+     "nl": "Wij hebben geen auto.",
+     "de": "Wir haben kein Auto."
+    },
+    {
+     "nl": "Werk jij morgen?",
+     "de": "Arbeitest du morgen?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Wortstellung: Verb an Position 2, Fragen",
+   "minutes": 3,
+   "body": "Gute Nachricht: Der niederländische Hauptsatz funktioniert wie der deutsche. Das konjugierte Verb steht an **Position 2**, egal was davor steht:\n- Ik ga morgen naar Rotterdam.\n- Morgen ga ik naar Rotterdam. (Inversion nach vorangestelltem Element, genau wie im Deutschen)\nJa/Nein-Fragen entstehen durch **Inversion**, das Verb rückt an Position 1: Ga je mee? Heb jij tijd?\nW-Fragen beginnen mit dem Fragewort, danach folgt das Verb:\n- **wie** (wer!), **wat** (was), **waar** (wo), **wanneer** (wann), **waarom** (warum), **welke** (welche), **hoe** (wie!)\nTypischer Fehler: die falschen Freunde unter den Fragewörtern. Niederländisches wie heißt 'wer', deutsches 'wie' heißt hoe, und waar heißt 'wo', nicht 'wahr'. Diese drei verwechseln deutsche Lerner monatelang, bewusst gegenlernen.",
+   "examples": [
+    {
+     "nl": "Morgen ga ik naar Amsterdam.",
+     "de": "Morgen fahre ich nach Amsterdam."
+    },
+    {
+     "nl": "Wie ben jij?",
+     "de": "Wer bist du?"
+    },
+    {
+     "nl": "Hoe laat is het?",
+     "de": "Wie spät ist es?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Diminutiv -je und Demonstrativa deze/die, dit/dat",
+   "minutes": 3,
+   "body": "Der Diminutiv ist im Niederländischen allgegenwärtig, viel häufiger als im Deutschen, und oft neutral gemeint (een biertje, een uurtje).\n- Grundform: **-je** (huis, huisje)\n- **-tje** nach langem Vokal oder nach l, n, r (auto, autootje; stoel, stoeltje)\n- **-pje** nach m (boom, boompje)\n- Jedes Diminutiv ist ein **het**-Wort: het meisje, het biertje.\nDemonstrativa richten sich nach dem Artikel:\n- de-Wörter: **deze** (dieser, nah) und **die** (jener, fern): deze man, die vrouw\n- het-Wörter: **dit** (nah) und **dat** (fern): dit huis, dat boek\nMerksatz: deze und die gehören zu de, dit und dat zu het.\nTypischer Fehler: dit man oder deze huis. Wer den Artikel mitgelernt hat (Lektion 3), wählt automatisch richtig.",
+   "examples": [
+    {
+     "nl": "Zullen we een biertje drinken?",
+     "de": "Wollen wir ein Bierchen trinken?"
+    },
+    {
+     "nl": "Deze stad is mooi.",
+     "de": "Diese Stadt ist schön."
+    },
+    {
+     "nl": "Dat huis is te duur.",
+     "de": "Jenes Haus ist zu teuer."
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Wiederholung Woche 1: fünf Stolpersteine",
+   "minutes": 2,
+   "body": "Kompakter Wochenrückblick, die fünf häufigsten Fehlerquellen deutscher Lerner:\n- **g-Laut**: g und ch sind immer der Rachenlaut wie in 'Bach', auch am Wortanfang (goed, gaan). Nie deutsches g sprechen.\n- **de/het**: im Zweifel de (75 Prozent), Diminutive immer het. Artikel konsequent mitlernen.\n- **niet/geen**: wo Deutsch 'kein' sagt, steht geen (geen geld). Alles andere verneint niet.\n- **V2**: Verb an Position 2, nach vorangestelltem Element Inversion, wie im Deutschen. Dem deutschen Satzgefühl darf man hier vertrauen.\n- **False Friends, erste Runde**: wie heißt 'wer', hoe heißt 'wie', waar heißt 'wo'. Dazu: de winkel ist der Laden, de zee ist das Meer, het meer ist der See, bellen heißt anrufen.\nWenn alle fünf Punkte sitzen, ist Woche 1 geschafft.",
+   "examples": [
+    {
+     "nl": "Wie belt er?",
+     "de": "Wer ruft an?"
+    },
+    {
+     "nl": "Ik heb geen geld.",
+     "de": "Ich habe kein Geld."
+    },
+    {
+     "nl": "Morgen gaan we naar de winkel.",
+     "de": "Morgen gehen wir in den Laden."
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "title": "Modalverben und Satzklammer",
+   "minutes": 3,
+   "body": "Die fünf Modalverben entsprechen fast eins zu eins den deutschen:\n- **kunnen** (können): ik kan, jij kunt, hij kan, wij kunnen\n- **moeten** (müssen): ik moet, wij moeten\n- **mogen** (dürfen): ik mag, wij mogen\n- **willen** (wollen): ik wil, wij willen\n- **zullen** (werden, für Zukunft und Vorschläge): ik zal, wij zullen\nDie Satzstruktur ist identisch mit dem Deutschen: Modalverb an Position 2, der **Infinitiv ans Satzende** (Satzklammer): Ik moet morgen vroeg werken.\nMerkpunkte:\n- 1. und 3. Person Singular sind gleich und ohne -t: ik kan, hij kan.\n- **mogen** heißt dürfen, nicht mögen. 'Ich mag Käse' ist ik houd van kaas.\nTypischer Fehler: hij wilt statt hij wil (umgangssprachlich verbreitet, standardsprachlich falsch).",
+   "examples": [
+    {
+     "nl": "Ik moet morgen vroeg opstaan.",
+     "de": "Ich muss morgen früh aufstehen."
+    },
+    {
+     "nl": "Kun je me helpen?",
+     "de": "Kannst du mir helfen?"
+    },
+    {
+     "nl": "Hier mag je niet roken.",
+     "de": "Hier darfst du nicht rauchen."
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "title": "Adjektivflexion: die e-Regel",
+   "minutes": 3,
+   "body": "Deutsche Adjektivendungen sind ein Tabellenmonster, das Niederländische braucht genau eine Regel. Attributiv (vor dem Substantiv) bekommt das Adjektiv fast immer ein **-e**:\n- de grote stad, een grote stad, het grote huis\nDie einzige Ausnahme: **unbestimmt + het-Wort**, dann keine Endung:\n- een groot huis, een mooi boek (aber: het grote huis, het mooie boek)\nPrädikativ (nach zijn, worden usw.) bleibt das Adjektiv immer endungslos, wie im Deutschen:\n- het huis is groot, de stad is mooi\nMerkpunkte:\n- Die Schreibung passt sich an: groot wird grote (ein o fällt weg), dik wird dikke (Konsonant verdoppelt).\n- Die Ausnahme gilt nur im Singular nach een, geen, elk und ähnlichen Wörtern.\nTypischer Fehler: een grote huis. Bei het-Wörtern mit een die Endung weglassen.",
+   "examples": [
+    {
+     "nl": "Rotterdam is een grote stad.",
+     "de": "Rotterdam ist eine große Stadt."
+    },
+    {
+     "nl": "Wij zoeken een groot huis.",
+     "de": "Wir suchen ein großes Haus."
+    },
+    {
+     "nl": "Het grote huis is duur.",
+     "de": "Das große Haus ist teuer."
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "title": "Possessiva und Objektpronomen",
+   "minutes": 3,
+   "body": "Die Possessiva ähneln den deutschen stark:\n- **mijn** (mein), **jouw/je** (dein), **uw** (Ihr), **zijn** (sein), **haar** (ihr), **ons/onze** (unser), **jullie** (euer), **hun** (ihr, Plural)\n- Nur **ons** wird flektiert: ons vor het-Wörtern (ons huis), **onze** vor de-Wörtern und im Plural (onze auto, onze boeken).\nObjektpronomen:\n- **mij/me**, **jou/je**, **u**, **hem**, **haar**, **het**, **ons**, **jullie**, **hen/hun/ze**\nMerkpunkte:\n- Niederländisch unterscheidet nicht zwischen Dativ und Akkusativ: mij deckt 'mir' und 'mich' ab, eine echte Erleichterung.\n- Für 'sie' (Plural) als Objekt ist gesprochen **ze** immer richtig; hen und hun sind eher Schriftsprache.\n- zijn ist zugleich das Verb 'sein' und das Possessiv 'sein', der Kontext entscheidet.\nTypischer Fehler: 'ihr Haus' (von ihr) ist haar huis, 'ihr Haus' (von ihnen) ist hun huis.",
+   "examples": [
+    {
+     "nl": "Onze auto staat voor ons huis.",
+     "de": "Unser Auto steht vor unserem Haus."
+    },
+    {
+     "nl": "Kun je mij helpen?",
+     "de": "Kannst du mir helfen?"
+    },
+    {
+     "nl": "Ik ken hen niet.",
+     "de": "Ich kenne sie nicht."
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "title": "Perfekt mit hebben: het kofschip",
+   "minutes": 3,
+   "body": "Das Perfekt funktioniert wie im Deutschen: **hebben** an Position 2, Partizip ans Satzende. Regelmäßige Partizipien: **ge-** + Stamm + **-d** oder **-t**.\nWelche Endung? Die Eselsbrücke **'t kofschip**:\n- Endet der Stamm auf einen Konsonanten aus 't kofschip (**t, k, f, s, ch, p**): Endung **-t** (werken, gewerkt; fietsen, gefietst)\n- Alle anderen Stämme: Endung **-d** (wonen, gewoond; spelen, gespeeld)\nMerkpunkte:\n- Maßgeblich ist der Konsonant des Infinitivs ohne -en: bei reizen zählt das **z**, also gereisd (obwohl der Stamm reis geschrieben wird). Ebenso leven, geleefd.\n- Verben mit unbetontem Präfix (be-, ver-, ont-, her-) bekommen kein ge-: betalen, betaald, wie deutsch 'bezahlt'.\nTypischer Fehler: gereist nach deutschem Vorbild, niederländisch ist gereisd.",
+   "examples": [
+    {
+     "nl": "Ik heb gisteren gewerkt.",
+     "de": "Ich habe gestern gearbeitet."
+    },
+    {
+     "nl": "Wij hebben in Rotterdam gewoond.",
+     "de": "Wir haben in Rotterdam gewohnt."
+    },
+    {
+     "nl": "Hij heeft de rekening betaald.",
+     "de": "Er hat die Rechnung bezahlt."
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "title": "Perfekt mit zijn und unregelmäßige Partizipien",
+   "minutes": 3,
+   "body": "Wie im Deutschen bilden manche Verben das Perfekt mit **zijn** statt hebben: Verben der **Bewegung** mit Richtung und des **Zustandswechsels**.\n- ik ben gegaan (gegangen), hij is gekomen (gekommen), zij is geworden (geworden)\n- auch: gebleven (geblieben), gebeurd (passiert), begonnen (begonnen)\nDas deutsche Gefühl trägt fast immer: wo du 'ist gegangen' sagst, sagt Niederländisch is gegaan.\nDie häufigsten unregelmäßigen Partizipien, meist auf **-en** wie im Deutschen:\n- doen: gedaan, zien: gezien, eten: gegeten, drinken: gedronken\n- kopen: gekocht, brengen: gebracht, denken: gedacht, zeggen: gezegd\n- schrijven: geschreven, vinden: gevonden, hebben: gehad, zijn: geweest\nMerkpunkt: fietsen und lopen mit Zielangabe nehmen zijn (ik ben naar huis gefietst), ohne Ziel hebben.\nTypischer Fehler: ik heb gegaan, oft vom Englischen beeinflusst. Deutsch denken hilft.",
+   "examples": [
+    {
+     "nl": "Zij is gisteren naar Utrecht gegaan.",
+     "de": "Sie ist gestern nach Utrecht gefahren."
+    },
+    {
+     "nl": "Wat is er gebeurd?",
+     "de": "Was ist passiert?"
+    },
+    {
+     "nl": "Ik heb het boek gevonden.",
+     "de": "Ich habe das Buch gefunden."
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "title": "Trennbare Verben: opbellen, ik bel op",
+   "minutes": 3,
+   "body": "Trennbare Verben funktionieren fast genauso wie im Deutschen, eine große Hilfe. Das betonte Präfix trennt sich im Hauptsatz ab und wandert ans Ende:\n- opbellen (anrufen): Ik bel je morgen op.\n- meenemen (mitnehmen): Neem je een paraplu mee?\nIm Perfekt schiebt sich **ge** zwischen Präfix und Stamm, wie im deutschen 'angerufen':\n- opgebeld, meegenomen, aangekomen\nIm Nebensatz bleibt das Verb zusammen, ebenfalls wie im Deutschen:\n- ... omdat ik je morgen opbel (... weil ich dich morgen anrufe)\nMerkpunkte:\n- Häufige trennbare Präfixe: op-, aan-, mee-, uit-, af-, terug-, binnen-.\n- Untrennbar (unbetont) sind be-, ver-, ont-, her-, ohne ge- im Partizip.\n- Mit Modalverb steht der Infinitiv komplett am Ende: ik moet je opbellen.\nTypischer Fehler: hier kaum welche! Einfach die deutsche Struktur übertragen.",
+   "examples": [
+    {
+     "nl": "Ik bel je vanavond op.",
+     "de": "Ich rufe dich heute Abend an."
+    },
+    {
+     "nl": "Hij heeft me gisteren opgebeld.",
+     "de": "Er hat mich gestern angerufen."
+    },
+    {
+     "nl": "Neem je paspoort mee!",
+     "de": "Nimm deinen Pass mit!"
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "title": "Selbsttest: Perfekt und Wortstellung",
+   "minutes": 2,
+   "body": "Kurze Konsolidierung, heute kein neuer Stoff. Perfekt und Wortstellung sind das Rückgrat der letzten Lektionen, deshalb ein Selbsttest. Übersetze die drei Sätze im Kopf ins Niederländische, sprich sie laut und vergleiche dann mit der Auflösung in den Beispielen:\n- Satz 1: 'Ich habe gestern in Rotterdam gearbeitet.' (hebben-Perfekt, kofschip)\n- Satz 2: 'Sie ist um zehn Uhr nach Hause gegangen.' (zijn-Perfekt, Bewegung)\n- Satz 3: 'Er hat mich heute Morgen angerufen.' (trennbares Verb im Perfekt)\nCheckliste beim Vergleichen:\n- Steht das Hilfsverb an Position 2?\n- Steht das Partizip am Satzende?\n- hebben oder zijn richtig gewählt?\n- Bei opbellen: ge zwischen Präfix und Stamm (opgebeld)?\nWenn alle drei sitzen: weiter zu Lektion 15. Wenn nicht: Lektionen 11 bis 13 kurz überfliegen.",
+   "examples": [
+    {
+     "nl": "Ik heb gisteren in Rotterdam gewerkt.",
+     "de": "Ich habe gestern in Rotterdam gearbeitet."
+    },
+    {
+     "nl": "Zij is om tien uur naar huis gegaan.",
+     "de": "Sie ist um zehn Uhr nach Hause gegangen."
+    },
+    {
+     "nl": "Hij heeft me vanochtend opgebeld.",
+     "de": "Er hat mich heute Morgen angerufen."
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "title": "Imperativ und er is / er zijn",
+   "minutes": 3,
+   "body": "Der Imperativ ist denkbar einfach: der bloße **Stamm**, für Singular und Plural gleich:\n- Kom! Kijk! Ga zitten! Wacht even!\n- Höfliche Form: Stamm + t mit u dahinter: **Gaat u** zitten. Komt u binnen.\n- Verneint mit niet: Doe dat niet!\n'Es gibt' heißt **er is** (Singular) oder **er zijn** (Plural), wörtlich 'da ist / da sind':\n- Er is een probleem. (Es gibt ein Problem.)\n- Er zijn veel fietsen in Amsterdam. (Es gibt viele Fahrräder in Amsterdam.)\nMerkpunkte:\n- Das kleine Wort **er** ist generell sehr häufig, auch als Ortsangabe: ik woon er (ich wohne dort).\n- Numerus beachten: er is bei Singular, er zijn bei Plural, anders als das starre deutsche 'es gibt'.\nTypischer Fehler: het geeft een probleem, wörtlich aus dem Deutschen. Immer er is oder er zijn.",
+   "examples": [
+    {
+     "nl": "Kom binnen en ga zitten!",
+     "de": "Komm herein und setz dich!"
+    },
+    {
+     "nl": "Er is een probleem met de trein.",
+     "de": "Es gibt ein Problem mit dem Zug."
+    },
+    {
+     "nl": "Er zijn veel fietsen in Amsterdam.",
+     "de": "Es gibt viele Fahrräder in Amsterdam."
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "title": "Komparativ und Superlativ: groter dan!",
+   "minutes": 3,
+   "body": "Die Steigerung funktioniert wie im Deutschen mit -er und -st:\n- Komparativ: **-er**: mooi, mooier; groot, groter\n- Superlativ: **-st**: mooist, grootst; meist mit het: het mooist\n- Adjektive auf -r schieben ein d ein: duur, duurder; lekker, lekkerder\nDer Vergleich, hier lauert der Hauptfehler:\n- 'größer als' heißt **groter dan**: dan, nicht als!\n- **als** steht nur beim Gleichheitsvergleich: even groot als (genauso groß wie)\nUnregelmäßig sind dieselben Kandidaten wie im Deutschen:\n- goed, **beter**, **best** (gut, besser, am besten)\n- veel, **meer**, **meest** (viel, mehr, am meisten)\n- weinig, minder, minst (wenig, weniger, am wenigsten)\n- graag, liever, liefst (gern, lieber, am liebsten)\nTypischer Fehler: groter als nach deutschem Sprachgefühl. Merkhilfe: niederländisches dan entspricht deutschem 'als', niederländisches als entspricht deutschem 'wie'.",
+   "examples": [
+    {
+     "nl": "Rotterdam is groter dan Delft.",
+     "de": "Rotterdam ist größer als Delft."
+    },
+    {
+     "nl": "Dit is het beste restaurant van de stad.",
+     "de": "Das ist das beste Restaurant der Stadt."
+    },
+    {
+     "nl": "Ik drink liever thee dan koffie.",
+     "de": "Ich trinke lieber Tee als Kaffee."
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "title": "Nebensätze: dat, omdat, als, aber want",
+   "minutes": 3,
+   "body": "Nebensätze funktionieren wie im Deutschen: die Konjunktion leitet ein, das konjugierte Verb wandert ans **Ende**:\n- Ik denk **dat** hij morgen komt. (dass)\n- Ik blijf thuis, **omdat** ik ziek ben. (weil)\n- **Als** het regent, blijven we binnen. (wenn, falls)\nNach vorangestelltem Nebensatz folgt im Hauptsatz Inversion, ebenfalls wie im Deutschen: Als het regent, **blijven we** binnen.\nDer Sonderfall: **want** heißt ebenfalls 'weil, denn', ist aber eine Hauptsatz-Konjunktion mit V2, wie deutsches 'denn':\n- Ik blijf thuis, want ik **ben** ziek.\nomdat oder want?\n- omdat: Verb ans Ende, betont den Grund, kann auf waarom? antworten.\n- want: normale Hauptsatzstellung, hängt eine Begründung locker an.\nTypischer Fehler: want ik ziek ben (Verbendstellung nach want). Eselsbrücke: want = denn, und nach 'denn' bleibt auch im Deutschen der Hauptsatz.",
+   "examples": [
+    {
+     "nl": "Ik denk dat hij gelijk heeft.",
+     "de": "Ich denke, dass er recht hat."
+    },
+    {
+     "nl": "We blijven thuis, omdat het regent.",
+     "de": "Wir bleiben zu Hause, weil es regnet."
+    },
+    {
+     "nl": "Ik ga slapen, want ik ben moe.",
+     "de": "Ich gehe schlafen, denn ich bin müde."
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "title": "Präteritum: -de/-te und was, had, ging",
+   "minutes": 3,
+   "body": "Das regelmäßige Präteritum nutzt dieselbe kofschip-Logik wie das Perfekt:\n- Stamm + **-te(n)** nach kofschip-Konsonant: werken, werkte, werkten\n- Stamm + **-de(n)** sonst: wonen, woonde, woonden\nDie wichtigsten unregelmäßigen Formen, ohne die kein Text auskommt:\n- zijn: **was/waren**, hebben: **had/hadden**\n- gaan: **ging**, komen: **kwam/kwamen**, zien: **zag/zagen**\n- doen: **deed/deden**, staan: **stond/stonden**, kunnen: kon/konden, zullen: zou/zouden\nGebrauch:\n- Schriftlich und beim Erzählen zusammenhängender Vergangenheit: Präteritum.\n- Im Alltagsgespräch dominiert das Perfekt (wie im gesprochenen Deutsch), aber was, waren, had und hadden sind auch mündlich völlig normal.\nTypischer Fehler für Norddeutsche: zu viel Präteritum im Gespräch. Ik werkte gisteren klingt schriftlich, gesprochen sagt man ik heb gisteren gewerkt.",
+   "examples": [
+    {
+     "nl": "Vroeger woonde ik in Berlijn.",
+     "de": "Früher wohnte ich in Berlin."
+    },
+    {
+     "nl": "Het was mooi weer en we hadden tijd.",
+     "de": "Es war schönes Wetter und wir hatten Zeit."
+    },
+    {
+     "nl": "Zij kwam binnen en zag het meteen.",
+     "de": "Sie kam herein und sah es sofort."
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "title": "Futur: gaan + Infinitiv und zullen",
+   "minutes": 2,
+   "body": "Für die Zukunft hat Niederländisch zwei Wege, und oft reicht wie im Deutschen das Präsens mit Zeitangabe (ik kom morgen).\n- **gaan + Infinitiv** ist die Alltagsform: Ik ga morgen boodschappen doen. Wat ga je doen?\n- **zullen + Infinitiv** klingt formeller und trägt Zusatzbedeutungen: Versprechen (ik zal je helpen), Vermutung (het zal wel lukken) und vor allem den Vorschlag: **Zullen we ...?** (Sollen wir ...?)\nFormen von zullen: ik zal, jij zult, hij zal, wij zullen.\nMerkpunkte:\n- Zullen we gaan? ist die Standardfloskel für 'Sollen wir los?'\n- Für geplante Zukunft ist gaan nie falsch, im Zweifel gaan.\nTypischer Fehler: deutsches 'werden' mechanisch mit worden übersetzen. **worden** heißt 'werden' nur als Zustandswechsel (hij wordt boos), nie als Futur.",
+   "examples": [
+    {
+     "nl": "Ik ga morgen boodschappen doen.",
+     "de": "Ich gehe morgen einkaufen."
+    },
+    {
+     "nl": "Zullen we vanavond koken?",
+     "de": "Sollen wir heute Abend kochen?"
+    },
+    {
+     "nl": "Ik zal je morgen bellen.",
+     "de": "Ich werde dich morgen anrufen."
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "title": "Relativsätze: die, dat und waar + Präposition",
+   "minutes": 3,
+   "body": "Relativsätze wählen das Pronomen nach dem Artikel des Bezugsworts, das Verb steht am Ende, wie im Deutschen:\n- de-Wörter: **die**: de man die daar woont (der Mann, der dort wohnt)\n- het-Wörter: **dat**: het huis dat te koop staat (das Haus, das zum Verkauf steht)\nMit Präposition wird es anders als im Deutschen: für Sachen nutzt man **waar + Präposition**:\n- het huis **waarin** ik woon, oder gesprochen getrennt: het huis **waar** ik **in** woon\n- de stad waarover we praten (die Stadt, über die wir sprechen)\nFür Personen mit Präposition: Präposition + wie: de vrouw met wie ik werk.\nMerkpunkte:\n- die/dat folgt derselben Logik wie deze/dit (Lektion 6): der Artikel entscheidet.\n- Gesprochen ist die getrennte Variante (waar ... in) die normale.\nTypischer Fehler: het huis, in dat ik woon, nach deutschem Muster. Richtig: waarin oder waar ... in.",
+   "examples": [
+    {
+     "nl": "De man die naast ons woont, is aardig.",
+     "de": "Der Mann, der neben uns wohnt, ist nett."
+    },
+    {
+     "nl": "Het boek dat ik lees, is spannend.",
+     "de": "Das Buch, das ich lese, ist spannend."
+    },
+    {
+     "nl": "Dit is het huis waar ik in woon.",
+     "de": "Das ist das Haus, in dem ich wohne."
+    }
+   ]
+  }
+ ]
+}

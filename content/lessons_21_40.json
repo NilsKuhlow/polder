@@ -1,0 +1,405 @@
+{
+ "package": "lessons_21_40",
+ "lessons": [
+  {
+   "day": 21,
+   "title": "Halbzeit: Wortstellung im Gesamtbild",
+   "minutes": 3,
+   "body": "Halbzeit, Zeit für den Überblick über die Wortstellung. Die **Kernregel**: Im Hauptsatz steht das konjugierte Verb immer an **zweiter Stelle** (V2), genau wie im Deutschen.\n- Satzklammer: Modalverb oder hebben/zijn an Position 2, der Rest ans Ende: Ik wil vandaag een museum bezoeken.\n- Nebensatz: alle Verben ans Ende: ... dat ik vandaag een museum wil bezoeken.\n- Inversion: Beginnt der Satz mit einer Zeit- oder Ortsangabe, tauschen Subjekt und Verb: **Morgen ga ik** naar Rotterdam.\n- Fragen: Verb zuerst (Ga je mee?) oder Fragewort plus Verb (Waar woon je?).\nTypischer Fehler deutscher Lerner: nach daarom oder dan das Subjekt vor das Verb zu stellen. Auch dort gilt strikt V2: Daarom blijf ik thuis. Dein deutsches Satzgefühl trägt dich fast überall hin, nur die Inversion nach Adverbien am Satzanfang wird gern vergessen.",
+   "examples": [
+    {
+     "nl": "Morgen ga ik naar Rotterdam.",
+     "de": "Morgen fahre ich nach Rotterdam."
+    },
+    {
+     "nl": "Ik denk dat de trein om negen uur vertrekt.",
+     "de": "Ich denke, dass der Zug um neun Uhr abfährt."
+    },
+    {
+     "nl": "Ik wil vandaag een museum bezoeken.",
+     "de": "Ich will heute ein Museum besuchen."
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "title": "Konnektoren: want, omdat, dus und Co.",
+   "minutes": 3,
+   "body": "Konnektoren verbinden Sätze, verlangen aber unterschiedliche Wortstellung. Die **Kernregel**: **want, en, maar, of, dus** verbinden zwei Hauptsätze, danach bleibt normale V2-Stellung. **omdat, hoewel, terwijl, als, dat** leiten Nebensätze ein, das Verb wandert ans Ende.\n- Ik blijf thuis, want het regent. (V2, want = denn)\n- Ik blijf thuis, omdat het regent. (Endstellung, omdat = weil)\n- Adverbien wie **daarom, toch, echter, bovendien** stehen oft am Satzanfang und lösen Inversion aus: Daarom blijven we binnen.\n- hoewel (obwohl) und terwijl (während) verhalten sich wie im Deutschen: Verb ans Ende.\nTypischer Fehler: nach want das Verb ans Ende zu schieben, weil im Kopf das deutsche weil mitläuft. Merksatz: want = denn (Hauptsatz), omdat = weil (Nebensatz). dus entspricht also und bleibt beim Hauptsatz.",
+   "examples": [
+    {
+     "nl": "Ik blijf thuis, want het regent.",
+     "de": "Ich bleibe zu Hause, denn es regnet."
+    },
+    {
+     "nl": "Ik blijf thuis, omdat het regent.",
+     "de": "Ich bleibe zu Hause, weil es regnet."
+    },
+    {
+     "nl": "Het regent, daarom blijven we binnen.",
+     "de": "Es regnet, deshalb bleiben wir drinnen."
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "title": "Das kleine Wort er",
+   "minutes": 3,
+   "body": "Das Wörtchen **er** ist der heimliche Star des Niederländischen, es hat gleich mehrere Jobs.\n- Ort (wie dt. dort/da): Ik woon **er** al drie jaar.\n- Mit Zahl oder Menge, im Deutschen unsichtbar: Heb je fietsen? Ja, ik heb **er** twee (wörtlich: ich habe deren zwei).\n- Existenz: **Er is** een markt, **er zijn** veel bruggen (es gibt).\n- Pronominaladverbien: Präposition + het/dat wird zu er + Präposition: **ervan, erover, ermee, erop**. Nicht van het, sondern ervan.\nTypischer Fehler deutscher Lerner: er bei Mengenangaben weglassen (Ik heb twee statt Ik heb er twee), das klingt für Niederländer unvollständig. Zweiter Stolperstein: over het praten sagen statt erover praten. Merke: Sobald sich eine Präposition auf eine Sache (nicht Person) bezieht, greift die er-Form, genau wie deutsches darüber, damit, davon.",
+   "examples": [
+    {
+     "nl": "Ik woon er al drie jaar.",
+     "de": "Ich wohne dort schon drei Jahre."
+    },
+    {
+     "nl": "Heb je fietsen? Ja, ik heb er twee.",
+     "de": "Hast du Fahrräder? Ja, ich habe zwei (davon)."
+    },
+    {
+     "nl": "We praten er morgen over.",
+     "de": "Wir sprechen morgen darüber."
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "title": "Passiv Präsens mit worden",
+   "minutes": 2,
+   "body": "Das Passiv im Präsens funktioniert fast wie im Deutschen. Die **Kernregel**: **worden** + Partizip, der Handelnde wird mit **door** angeschlossen.\n- De brug wordt gebouwd: die Brücke wird gebaut.\n- Formen: ik word, jij wordt, hij wordt, wij worden.\n- Handelnder: door de gemeente (von der Gemeinde). Es gibt nur door, keine Unterscheidung von/durch wie im Deutschen.\n- Unpersönliches Passiv mit er: Er wordt gelachen (es wird gelacht).\nTypischer Fehler: worden mit werden im Sinn von etwas werden verwechseln. Beides heißt worden: Hij wordt architect (er wird Architekt) und Het huis wordt verkocht (das Haus wird verkauft). Der Kontext entscheidet. Schreib-Tipp: word und wordt klingen gleich, nur die Schreibung unterscheidet sich (ik word, jij wordt, hij wordt).",
+   "examples": [
+    {
+     "nl": "Het gebouw wordt gerenoveerd.",
+     "de": "Das Gebäude wird renoviert."
+    },
+    {
+     "nl": "De brug wordt door de gemeente gebouwd.",
+     "de": "Die Brücke wird von der Gemeinde gebaut."
+    },
+    {
+     "nl": "Er wordt veel gefietst in Nederland.",
+     "de": "In den Niederlanden wird viel Rad gefahren."
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "title": "om te und te + Infinitiv",
+   "minutes": 3,
+   "body": "Zweck und Absicht drückt das Niederländische mit **om te** + Infinitiv aus, das entspricht deutschem um zu.\n- Ik ga naar de markt **om** kaas **te** kopen: um Käse zu kaufen.\n- om steht vorn, te direkt vor dem Infinitiv am Ende, die Ergänzungen dazwischen.\nNach bestimmten Verben steht nur **te** + Infinitiv, ohne om:\n- **proberen te**: Hij probeert Nederlands te spreken.\n- **beginnen te**: Het begint te regenen.\n- **hoeven niet te**: Je hoeft niet te betalen (du brauchst nicht zu zahlen). hoeven existiert nur mit Verneinung, die positive Entsprechung ist moeten.\nTypischer Fehler deutscher Lerner: das deutsche um zu zu wörtlich übernehmen und om vergessen oder doppelt setzen. Merke: Zweck = om te, feste Verben wie proberen, beginnen, vergeten, beloven nehmen bloßes te.",
+   "examples": [
+    {
+     "nl": "Ik ga naar de markt om kaas te kopen.",
+     "de": "Ich gehe zum Markt, um Käse zu kaufen."
+    },
+    {
+     "nl": "Hij probeert Nederlands te spreken.",
+     "de": "Er versucht, Niederländisch zu sprechen."
+    },
+    {
+     "nl": "Je hoeft niet te betalen.",
+     "de": "Du brauchst nicht zu bezahlen."
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "title": "Ortspräpositionen vertieft",
+   "minutes": 3,
+   "body": "Ortspräpositionen entscheiden, ob man wie ein Tourist oder wie ein Local klingt. Die **Kernregel**: Niederländisch sagt **aan**, wo etwas an einer Wasserlinie oder Kante liegt.\n- **aan de gracht** wohnen, **aan zee**, **aan het water**: an der Gracht, am Meer, am Wasser.\n- **op straat** (auf der Straße), **op het plein**, aber **in de stad**, in de wijk.\n- naast (neben), tegenover (gegenüber), boven (über), onder (unter), langs (entlang): We lopen langs de haven.\n- **om ... heen** (um ... herum): We lopen om het gebouw heen.\nTypischer Fehler: deutsches an automatisch mit aan übersetzen. Auf dem Markt heißt op de markt, am Bahnhof meist bij het station. Für die Exkursion wichtig: het huis aan de gracht, het terras aan het water, de kraan op de kade.",
+   "examples": [
+    {
+     "nl": "Het hotel ligt aan de gracht.",
+     "de": "Das Hotel liegt an der Gracht."
+    },
+    {
+     "nl": "We lopen langs de haven naar de Erasmusbrug.",
+     "de": "Wir gehen am Hafen entlang zur Erasmusbrücke."
+    },
+    {
+     "nl": "Het café ligt tegenover het station.",
+     "de": "Das Café liegt gegenüber dem Bahnhof."
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "title": "Puffer: Passiv und er im Selbsttest",
+   "minutes": 2,
+   "body": "Kurze Wiederholung, heute testest du dich selbst. Erst die Regeln in einem Satz: Passiv = **worden** + Partizip (door für den Handelnden), **er** steht für Ort, Menge (ik heb er twee) und Existenz (er is/zijn).\nÜbersetze diese drei Sätze ins Niederländische, die Auflösung steht unten in den Beispielen:\n- 1. Das Fahrrad wird repariert.\n- 2. Hast du Ideen? Ja, ich habe zwei (davon).\n- 3. Es gibt einen Markt auf dem Platz.\nPrüfe dich ehrlich: Hast du bei Satz 2 an **er** gedacht? Das ist die häufigste Lücke deutscher Lerner, weil das Deutsche hier nichts Vergleichbares setzt. Bei Satz 3: er is + Singular, er zijn + Plural. Wenn alle drei sitzen, bist du für das Passiv der Vergangenheit morgen bereit.",
+   "examples": [
+    {
+     "nl": "De fiets wordt gerepareerd.",
+     "de": "Lösung 1: Das Fahrrad wird repariert."
+    },
+    {
+     "nl": "Heb je ideeën? Ja, ik heb er twee.",
+     "de": "Lösung 2: Hast du Ideen? Ja, ich habe zwei (davon)."
+    },
+    {
+     "nl": "Er is een markt op het plein.",
+     "de": "Lösung 3: Es gibt einen Markt auf dem Platz."
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "title": "Passiv Vergangenheit: werd und is gebouwd",
+   "minutes": 3,
+   "body": "Das Passiv der Vergangenheit enthält den **wichtigsten Unterschied zum Deutschen** überhaupt.\n- Präteritum: **werd** + Partizip: De brug werd gebouwd (die Brücke wurde gebaut), Plural werden.\n- Perfekt: **is** + Partizip, **ohne geworden**: Het centrum is verwoest, niemals is verwoest geworden.\nDie **Kernregel**: Wo Deutsch ist gebaut worden sagt, sagt Niederländisch nur is gebouwd. Das geworden entfällt komplett.\n- De Erasmusbrug is in 1996 geopend: die Erasmusbrücke ist 1996 eröffnet worden.\n- Der Handelnde bleibt bei door: is door Piet Blom ontworpen.\nTypischer Fehler, fast garantiert: geworden anhängen (is gebouwd geworden). Das verstehen Niederländer, es klingt aber sofort deutsch. Merkhilfe für die Exkursion: Rotterdam werd in 1940 verwoest en is daarna opnieuw opgebouwd. Einmal Präteritum, einmal Perfekt, beide ohne geworden.",
+   "examples": [
+    {
+     "nl": "De Erasmusbrug werd in 1996 geopend.",
+     "de": "Die Erasmusbrücke wurde 1996 eröffnet."
+    },
+    {
+     "nl": "Het centrum van Rotterdam is in 1940 verwoest.",
+     "de": "Das Zentrum von Rotterdam ist 1940 zerstört worden."
+    },
+    {
+     "nl": "De kubuswoningen zijn door Piet Blom ontworpen.",
+     "de": "Die Kubushäuser sind von Piet Blom entworfen worden."
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "title": "Konditional mit zou/zouden",
+   "minutes": 3,
+   "body": "Würde-Sätze bildet das Niederländische mit **zou** (Singular) und **zouden** (Plural) + Infinitiv, das ist das Präteritum von zullen.\n- Ik zou graag een rondvaart boeken: ich würde gern eine Rundfahrt buchen.\n- Höfliche Bitte: **Zou u ...?**: Zou u mij de weg kunnen wijzen? (Könnten Sie mir den Weg zeigen?)\n- Irreale Bedingung: **als** + Präteritum, Hauptsatz mit zou: Als ik rijk was, zou ik aan een gracht wonen.\nMerkpunkte:\n- Im als-Satz steht schlichtes Präteritum (was, had), es gibt keinen Konjunktiv wie deutsches wäre/hätte.\n- zou + kunnen/willen/moeten macht Bitten weicher: Zou je me kunnen helpen?\nTypischer Fehler: nach als das zou gleich mitzunehmen (als ik zou rijk zijn). Besser wie im gepflegten Deutsch: Bedingung im Präteritum, zou nur im Hauptsatz.",
+   "examples": [
+    {
+     "nl": "Zou u mij de weg naar de haven kunnen wijzen?",
+     "de": "Könnten Sie mir den Weg zum Hafen zeigen?"
+    },
+    {
+     "nl": "Als ik rijk was, zou ik aan een gracht wonen.",
+     "de": "Wenn ich reich wäre, würde ich an einer Gracht wohnen."
+    },
+    {
+     "nl": "Ik zou graag een rondvaart boeken.",
+     "de": "Ich würde gern eine Grachtenfahrt buchen."
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "title": "Präteritum vs. Perfekt im Gebrauch",
+   "minutes": 3,
+   "body": "Wann Präteritum, wann Perfekt? Die Formen kennst du, jetzt geht es um den Gebrauch. Die **Kernregel**: Im Gespräch über Vergangenes nimmt das Niederländische das **Perfekt**, für Erzählungen, Beschreibungen und Hintergründe das **Präteritum**. Das ist klarer geregelt als im Deutschen.\n- Gespräch, neue Information: Ik heb gisteren de haven bezocht.\n- Erzählung, Zustand, Ereigniskette: Vroeger stonden hier pakhuizen. Toen was de stad veel kleiner.\n- Signalwörter: **toen** (damals) und **vroeger** (früher) ziehen fast immer Präteritum nach sich.\n- Typisches Muster: Einstieg im Perfekt, Details im Präteritum: Ik ben in Rotterdam geweest. Het was prachtig, we liepen urenlang langs de kades.\nTypischer Fehler norddeutscher Lerner: überall Präteritum (ik bezocht) wie in der Schriftsprache. Im Gespräch klingt das steif, dort gehört das Perfekt hin.",
+   "examples": [
+    {
+     "nl": "Ik heb gisteren het Maritiem Museum bezocht.",
+     "de": "Ich habe gestern das Schifffahrtsmuseum besucht."
+    },
+    {
+     "nl": "Vroeger stonden hier pakhuizen.",
+     "de": "Früher standen hier Lagerhäuser."
+    },
+    {
+     "nl": "Toen lag de haven nog midden in de stad.",
+     "de": "Damals lag der Hafen noch mitten in der Stadt."
+    }
+   ]
+  },
+  {
+   "day": 31,
+   "title": "Indirekte Fragen und Rede",
+   "minutes": 3,
+   "body": "Indirekte Fragen und Rede funktionieren wie deutsche Nebensätze: Verb ans Ende.\n- Ob-Fragen mit **of**: Ik weet niet **of** de rondvaart vandaag vaart (ob die Rundfahrt heute fährt).\n- W-Fragen: Fragewort + Endstellung: Ik weet niet **waar** het station **is**. Niemals die direkte Wortstellung (waar is het station) im Nebensatz behalten.\n- Indirekte Rede mit **zeggen dat**: De gids zegt dat de haven vroeger de grootste van de wereld was. Kein Konjunktiv wie im Deutschen (sie sagte, er sei), einfach Indikativ.\nMerkpunkte:\n- of heißt hier ob, zwischen zwei Hauptsätzen heißt of oder. Der Kontext klärt das.\n- Höflich fragen auf der Exkursion: Weet u misschien waar de kubuswoningen zijn?\nTypischer Fehler: in der indirekten Frage die Frage-Wortstellung behalten. Erst das W-Wort, dann Subjekt, das Verb ganz ans Ende.",
+   "examples": [
+    {
+     "nl": "Ik weet niet waar het station is.",
+     "de": "Ich weiß nicht, wo der Bahnhof ist."
+    },
+    {
+     "nl": "Weet u of de rondvaart vandaag vaart?",
+     "de": "Wissen Sie, ob die Rundfahrt heute fährt?"
+    },
+    {
+     "nl": "De gids zegt dat de haven vroeger midden in de stad lag.",
+     "de": "Der Stadtführer sagt, dass der Hafen früher mitten in der Stadt lag."
+    }
+   ]
+  },
+  {
+   "day": 32,
+   "title": "Reflexivverben",
+   "minutes": 2,
+   "body": "Reflexivverben nehmen im Niederländischen diese Pronomen: **me, je, zich, ons, je, zich** (für ik, jij, hij/zij/u, wij, jullie, zij).\n- Ik voel **me** goed: ich fühle mich gut.\n- Hij vergist **zich**: er irrt sich.\n- Wij herinneren **ons** de reis: wir erinnern uns an die Reise.\nDie gute Nachricht: Es gibt **keinen Dativ/Akkusativ-Unterschied** wie im Deutschen (mich/mir). me ist immer me: Ik was me (ich wasche mich), Ik kan me dat voorstellen (ich kann mir das vorstellen).\nMerkpunkte:\n- u kann zich oder u nehmen: Voelt u zich goed?\n- zich herinneren steht direkt mit Objekt, ohne Präposition: Ik herinner me de stad.\nTypischer Fehler: zich als Allzweckwort für alle Personen benutzen. zich gilt nur für die dritte Person und u, sonst me, je, ons.",
+   "examples": [
+    {
+     "nl": "Ik voel me vandaag goed.",
+     "de": "Ich fühle mich heute gut."
+    },
+    {
+     "nl": "Hij vergist zich vaak.",
+     "de": "Er irrt sich oft."
+    },
+    {
+     "nl": "Wij herinneren ons de reis nog goed.",
+     "de": "Wir erinnern uns noch gut an die Reise."
+    }
+   ]
+  },
+  {
+   "day": 33,
+   "title": "laten + Infinitiv",
+   "minutes": 3,
+   "body": "**laten** + Infinitiv deckt zwei deutsche Bedeutungen ab.\n- Veranlassen (etwas machen lassen): Ik **laat** mijn fiets **repareren**: ich lasse mein Fahrrad reparieren. De stad laat een nieuwe brug bouwen.\n- Zulassen, belassen: Laat de deur open. Und die Alltagsfloskel: **Laat maar!** (schon gut, lass nur).\nDie Struktur ist wie im Deutschen: laten an Verbposition, der Infinitiv ans Satzende, **ohne te**.\nAuch **zien, horen, helpen** nehmen den bloßen Infinitiv:\n- We zien de schepen binnenvaren: wir sehen die Schiffe einlaufen.\n- Ik hoor hem zingen. Ze helpt me verhuizen.\nMerkpunkt fürs Perfekt: doppelter Infinitiv wie im Deutschen: Ik heb mijn fiets laten repareren.\nTypischer Fehler: ein te einschieben (laat te repareren). Nach laten, zien, horen, helpen steht der Infinitiv nackt. Für die Exkursion: De gemeente liet de oude haven ombouwen tot woonwijk.",
+   "examples": [
+    {
+     "nl": "Ik laat mijn fiets repareren.",
+     "de": "Ich lasse mein Fahrrad reparieren."
+    },
+    {
+     "nl": "De gemeente laat de oude haven ombouwen.",
+     "de": "Die Gemeinde lässt den alten Hafen umbauen."
+    },
+    {
+     "nl": "We zien de schepen de haven binnenvaren.",
+     "de": "Wir sehen die Schiffe in den Hafen einlaufen."
+    }
+   ]
+  },
+  {
+   "day": 34,
+   "title": "Puffer: B-Grammatik im Selbsttest",
+   "minutes": 2,
+   "body": "Konsolidierung, wieder mit Selbsttest. Kurz die drei Baustellen: Nebensatz = Verb ans Ende, Passiv Vergangenheit = **werd** + Partizip oder **is** + Partizip (ohne geworden!), Konditional = **zou/zouden** + Infinitiv.\nÜbersetze, die Auflösung steht unten in den Beispielen:\n- 1. Ich weiß, dass das Museum morgen geschlossen ist.\n- 2. Der Hafen wurde im Krieg zerstört.\n- 3. Wenn ich Zeit hätte, würde ich eine Rundfahrt machen.\nSelbstkontrolle: Steht in Satz 1 das Verb ganz am Ende? Hast du in Satz 2 werd benutzt (Erzählung über Vergangenes)? Und in Satz 3: als + Präteritum im Bedingungssatz, zou nur im Hauptsatz. Wenn zwei von drei sitzen, liegst du im Plan. Wenn alle drei sitzen, gönn dir heute die gesparten Minuten als Pause.",
+   "examples": [
+    {
+     "nl": "Ik weet dat het museum morgen gesloten is.",
+     "de": "Lösung 1: Ich weiß, dass das Museum morgen geschlossen ist."
+    },
+    {
+     "nl": "De haven werd in de oorlog verwoest.",
+     "de": "Lösung 2: Der Hafen wurde im Krieg zerstört."
+    },
+    {
+     "nl": "Als ik tijd had, zou ik een rondvaart maken.",
+     "de": "Lösung 3: Wenn ich Zeit hätte, würde ich eine Rundfahrt machen."
+    }
+   ]
+  },
+  {
+   "day": 35,
+   "title": "Wortbildung: Komposita und Endungen",
+   "minutes": 3,
+   "body": "Wortbildung ist dein Turbo für den Wortschatz. Die **Kernregel** für Komposita: **immer zusammenschreiben**, und der Artikel kommt vom **letzten Glied**.\n- de stad + het huis = **het** stadhuis (das Rathaus).\n- de haven + het gebied = het havengebied.\nWichtige Endungen mit festem Artikel:\n- **-heid** ist immer **de**: de vrijheid, de mogelijkheid (wie dt. -heit/-keit).\n- **-ing** ist immer **de**: de vernieuwing, de verbinding.\n- **-je** (Verkleinerung) ist immer **het**: het huisje, het bruggetje. Damit kannst du jedem Wort ein sicheres Genus verpassen.\nVorsilben bei Verben sind wie im Deutschen untrennbar: **be-** (bekijken, betrachten), **ver-** (verbouwen, umbauen), **ont-** (ontwerpen, entwerfen; ontstaan, entstehen).\nTypischer Fehler: Komposita auseinanderschreiben wie im Englischen. Niederländisch klebt wie Deutsch: stadsvernieuwingsproject, ein Wort.",
+   "examples": [
+    {
+     "nl": "Het stadhuis staat in het centrum.",
+     "de": "Das Rathaus steht im Zentrum."
+    },
+    {
+     "nl": "De vernieuwing van de wijk duurt jaren.",
+     "de": "Die Erneuerung des Viertels dauert Jahre."
+    },
+    {
+     "nl": "We huren een huisje aan de gracht.",
+     "de": "Wir mieten ein Häuschen an der Gracht."
+    }
+   ]
+  },
+  {
+   "day": 36,
+   "title": "Zahlen, Maße und Datum im Gespräch",
+   "minutes": 2,
+   "body": "Zahlen im echten Gespräch, das übt man am besten laut.\n- Jahreszahlen paarweise wie im Englischen: 1968 = **negentien achtenzestig**, 1996 = negentien zesennegentig. Ab 2000: tweeduizend acht.\n- Preise ohne Komma-Wort: 2,50 Euro = **twee euro vijftig**. An der Kasse auch kurz: dat is dan twee vijftig.\n- Datum mit einfacher Zahl: 3. Oktober = **drie oktober**, mit Präposition: op drie oktober.\n- Maße: twee meter hoog, honderd meter lang, dertig vierkante meter (Quadratmeter).\nMerkpunkte:\n- Einer vor Zehner wie im Deutschen: achtenzestig = achtundsechzig, ein echter Heimvorteil.\n- Uhrzeit-Erinnerung: half tien = 9:30, nicht 10:30!\nTypischer Fehler: Jahreszahlen umständlich als Tausender lesen. negentienhonderd achtenzestig ist möglich, aber die Kurzform negentien achtenzestig hörst du in jedem Museum und jeder Führung.",
+   "examples": [
+    {
+     "nl": "Het gebouw is uit negentien achtenzestig.",
+     "de": "Das Gebäude ist von 1968."
+    },
+    {
+     "nl": "Een koffie? Dat is dan twee euro vijftig.",
+     "de": "Ein Kaffee? Das macht dann zwei Euro fünfzig."
+    },
+    {
+     "nl": "De toren is ruim honderd meter hoog.",
+     "de": "Der Turm ist gut hundert Meter hoch."
+    }
+   ]
+  },
+  {
+   "day": 37,
+   "title": "Register: u vs. je",
+   "minutes": 2,
+   "body": "**u** oder **je**? Die Kernregel: In den Niederlanden wechselt man **schnell zu je**, deutlich schneller als in Deutschland zum Du. Belgien ist förmlicher.\n- u für: deutlich Ältere, offizielle Situationen, Ämter, erste Kontakte mit Respektspersonen.\n- je für: fast alle im Alltag, Kollegen, Bedienung im Café, oft sogar Kunden.\nDie Höflichkeitsformeln passen sich an:\n- **alstublieft** (zu u) / **alsjeblieft** (zu je): bitte, beim Geben und Bitten.\n- **dank u wel / dank je wel**: danke schön. Antwort: **graag gedaan** (gern geschehen).\n- bedankt geht immer und ist neutral.\nTypischer Fehler deutscher Lerner: zu lange beim u bleiben. Das wirkt in den Niederlanden distanziert, fast kühl. Wenn dein Gegenüber je sagt, sag auch je. In Antwerpen dagegen ruhig länger bei u bleiben, dort gilt das als normale Höflichkeit.",
+   "examples": [
+    {
+     "nl": "Kunt u mij helpen, alstublieft?",
+     "de": "Können Sie mir bitte helfen?"
+    },
+    {
+     "nl": "Wil je ook een koffie? Graag!",
+     "de": "Möchtest du auch einen Kaffee? Gerne!"
+    },
+    {
+     "nl": "Dank je wel! Graag gedaan.",
+     "de": "Danke schön! Gern geschehen."
+    }
+   ]
+  },
+  {
+   "day": 38,
+   "title": "Belgisch-Niederländisch in Flandern",
+   "minutes": 3,
+   "body": "In Antwerpen hörst du **Belgisch-Niederländisch** (Flämisch). Es ist dieselbe Sprache mit eigener Färbung, und Standardniederländisch wird überall verstanden.\n- Aussprache: die **zachte g**, das g/ch klingt weich wie in dt. ich, nicht rau wie im Norden. Insgesamt melodischer und ruhiger, oft leichter zu verstehen.\n- **ge/gij** statt je/jij in der Umgangssprache: Ge moet dat zien (das musst du sehen). Verstehen reicht, selbst bleibst du bei je.\n- Eigene Wörter: **proper** (sauber), **plezant** (angenehm, nett), **goesting** (Lust auf etwas): Ik heb goesting in koffie.\n- Höflichkeit: u und alstublieft halten sich länger, auch unter Jüngeren.\nFür die Exkursion: In Antwerpen kann kaai statt kade (Kai) auftauchen. Typischer Fehler: Flämisch als Dialekt belächeln oder Dialektwörter nachahmen. Höflich Standard sprechen, alles verstehen, freundlich bleiben: das ist die Strategie.",
+   "examples": [
+    {
+     "nl": "Ge moet de kathedraal echt zien.",
+     "de": "Du musst dir die Kathedrale wirklich ansehen. (flämisch: ge = du)"
+    },
+    {
+     "nl": "Antwerpen is een plezant stadje.",
+     "de": "Antwerpen ist ein angenehmes Städtchen."
+    },
+    {
+     "nl": "Ik heb goesting in een koffie aan de kaai.",
+     "de": "Ich habe Lust auf einen Kaffee am Kai."
+    }
+   ]
+  },
+  {
+   "day": 39,
+   "title": "Lesestrategien für B1-Texte",
+   "minutes": 3,
+   "body": "B1-Texte, Infotafeln und Museumstexte liest du schneller mit drei Strategien.\n- **Komposita zerlegen**, von rechts nach links: stadsvernieuwingsproject = project + vernieuwing + stad, also ein Projekt zur Stadterneuerung. Das letzte Glied trägt die Grundbedeutung.\n- **Deutsche Verwandtschaft nutzen**, die Lautverschiebung ist systematisch: nl **t** = dt **z** (tijd/Zeit, tien/zehn, twee/zwei), nl **d** = dt **t** (dag/Tag, deur/Tür, oud/alt), nl **k** = dt **ch** (maken/machen, ik/ich, breken/brechen).\n- **Skimming**: erst die Überschriften, dann den ersten Satz jedes Absatzes. Infotafeln und Artikel sind so gebaut, dass das für den Überblick reicht.\nTypischer Fehler: Wort für Wort lesen und bei jedem unbekannten Wort stoppen. Besser: Verwandtschaft raten, weiterlesen, nur nachschlagen, was zweimal auftaucht und wichtig scheint.",
+   "examples": [
+    {
+     "nl": "Het stadsvernieuwingsproject verandert de oude haven.",
+     "de": "Das Stadterneuerungsprojekt verändert den alten Hafen."
+    },
+    {
+     "nl": "De oude binnenstad werd na de oorlog herbouwd.",
+     "de": "Die alte Innenstadt wurde nach dem Krieg wieder aufgebaut."
+    },
+    {
+     "nl": "We maken tijd voor tien gebouwen per dag.",
+     "de": "Wir nehmen uns Zeit für zehn Gebäude pro Tag. (maken/machen, tijd/Zeit, tien/zehn, dag/Tag)"
+    }
+   ]
+  },
+  {
+   "day": 40,
+   "title": "Falsche Freunde und Stolpersteine",
+   "minutes": 3,
+   "body": "Zum Abschluss die gefährlichsten **falschen Freunde**, kompakt zum Einprägen.\n- **bellen** = anrufen (klingeln an der Tür = aanbellen): Ik bel je morgen.\n- **zee** = Meer, aber **meer** = See. Doppelt gedreht!\n- **huren** = mieten, völlig harmlos: een fiets huren.\n- **winkel** = Laden, Geschäft (die Ecke heißt hoek).\n- **slim** = schlau, clever (schlimm heißt erg).\n- **doof** = taub (doof heißt dom).\n- **monster** = Muster, Probe (und auch Monster, der Kontext entscheidet).\n- **wie** = wer: Wie is dat? = Wer ist das? (wie heißt hoe).\n- **wandelen** = spazieren gehen (nicht Bergwandern, das ist eher hiken).\nTypischer Fehler: bei huren rot werden und bei winkel an Geometrie denken. Nach 40 Tagen weißt du es besser. Veel succes in Antwerpen, Rotterdam en Amsterdam!",
+   "examples": [
+    {
+     "nl": "Ik bel je morgen even.",
+     "de": "Ich rufe dich morgen kurz an."
+    },
+    {
+     "nl": "We huren fietsen en wandelen langs de zee.",
+     "de": "Wir mieten Fahrräder und spazieren am Meer entlang."
+    },
+    {
+     "nl": "Die winkel is echt slim ingedeeld.",
+     "de": "Dieser Laden ist wirklich clever aufgeteilt."
+    }
+   ]
+  }
+ ]
+}
